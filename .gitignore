@@ -22,3 +22,20 @@ ms-playwright/
 # OS
 .DS_Store
 Thumbs.db
+
+# Next.js
+.next/
+**/.next/
+**/node_modules/
+
+# Environment secrets
+.env.*
+!.env.example
+!.env.local.example
+
+# Virtual environments
+.venv-1/
+
+# Local databases and backups
+*.db-*
+*.sqlite
